@@ -1,0 +1,7 @@
+Resilient Decision Tree Rules (Depth = 1, Uncertainty = 30%)
+========================================================
+
+|--- Storage_35440_VolFrac <= 0.02
+|   |--- value: [0.61, 0.31, 0.60, 0.33, 0.55]
+|--- Storage_35440_VolFrac >  0.02
+|   |--- value: [0.39, 0.52, 0.33, 0.55, 0.30]

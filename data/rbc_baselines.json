@@ -1,0 +1,1006 @@
+{
+  "Tri_V10_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V10_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V10_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V10_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V10_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V10_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V10_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V10_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V10_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V10_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V10_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V10_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V10_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur12": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur12_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur24": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur24_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur48": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur48_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V25_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Bell_V25_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V25_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V25_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewR_V25_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "SkewL_V25_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur12": {
+    "cso": 1791767.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur12_Noisy": {
+    "cso": 1870196.0,
+    "flood": 2969.0
+  },
+  "Bell_V50_Dur12": {
+    "cso": 3731095.0,
+    "flood": 10854.0
+  },
+  "Bell_V50_Dur12_Noisy": {
+    "cso": 4861906.0,
+    "flood": 714185.0
+  },
+  "Uniform_V50_Dur12": {
+    "cso": 2867490.0,
+    "flood": 0.0
+  },
+  "Uniform_V50_Dur12_Noisy": {
+    "cso": 2251564.0,
+    "flood": 0.0
+  },
+  "DoublePk_V50_Dur12": {
+    "cso": 3495784.0,
+    "flood": 427813.0
+  },
+  "DoublePk_V50_Dur12_Noisy": {
+    "cso": 3303566.0,
+    "flood": 399232.0
+  },
+  "SkewR_V50_Dur12": {
+    "cso": 146525.0,
+    "flood": 0.0
+  },
+  "SkewR_V50_Dur12_Noisy": {
+    "cso": 182737.0,
+    "flood": 0.0
+  },
+  "SkewL_V50_Dur12": {
+    "cso": 2293994.0,
+    "flood": 0.0
+  },
+  "SkewL_V50_Dur12_Noisy": {
+    "cso": 3115625.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur24": {
+    "cso": 1365994.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur24_Noisy": {
+    "cso": 2005697.0,
+    "flood": 0.0
+  },
+  "Bell_V50_Dur24": {
+    "cso": 2650666.0,
+    "flood": 0.0
+  },
+  "Bell_V50_Dur24_Noisy": {
+    "cso": 2867705.0,
+    "flood": 0.0
+  },
+  "Uniform_V50_Dur24": {
+    "cso": 963092.0,
+    "flood": 0.0
+  },
+  "Uniform_V50_Dur24_Noisy": {
+    "cso": 1069396.0,
+    "flood": 0.0
+  },
+  "DoublePk_V50_Dur24": {
+    "cso": 2456889.0,
+    "flood": 0.0
+  },
+  "DoublePk_V50_Dur24_Noisy": {
+    "cso": 2213978.0,
+    "flood": 194394.0
+  },
+  "SkewR_V50_Dur24": {
+    "cso": 1850958.0,
+    "flood": 0.0
+  },
+  "SkewR_V50_Dur24_Noisy": {
+    "cso": 1386530.0,
+    "flood": 0.0
+  },
+  "SkewL_V50_Dur24": {
+    "cso": 2493501.0,
+    "flood": 0.0
+  },
+  "SkewL_V50_Dur24_Noisy": {
+    "cso": 2290017.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur48": {
+    "cso": 1062442.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur48_Noisy": {
+    "cso": 1088465.0,
+    "flood": 0.0
+  },
+  "Bell_V50_Dur48": {
+    "cso": 1627514.0,
+    "flood": 0.0
+  },
+  "Bell_V50_Dur48_Noisy": {
+    "cso": 1293518.0,
+    "flood": 0.0
+  },
+  "Uniform_V50_Dur48": {
+    "cso": 683892.0,
+    "flood": 0.0
+  },
+  "Uniform_V50_Dur48_Noisy": {
+    "cso": 559927.0,
+    "flood": 0.0
+  },
+  "DoublePk_V50_Dur48": {
+    "cso": 1677734.0,
+    "flood": 0.0
+  },
+  "DoublePk_V50_Dur48_Noisy": {
+    "cso": 1653840.0,
+    "flood": 0.0
+  },
+  "SkewR_V50_Dur48": {
+    "cso": 1161620.0,
+    "flood": 0.0
+  },
+  "SkewR_V50_Dur48_Noisy": {
+    "cso": 743789.0,
+    "flood": 0.0
+  },
+  "SkewL_V50_Dur48": {
+    "cso": 1669045.0,
+    "flood": 471.0
+  },
+  "SkewL_V50_Dur48_Noisy": {
+    "cso": 850793.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur96": {
+    "cso": 184090.0,
+    "flood": 0.0
+  },
+  "Tri_V50_Dur96_Noisy": {
+    "cso": 148408.0,
+    "flood": 0.0
+  },
+  "Bell_V50_Dur96": {
+    "cso": 224631.0,
+    "flood": 0.0
+  },
+  "Bell_V50_Dur96_Noisy": {
+    "cso": 399716.0,
+    "flood": 0.0
+  },
+  "Uniform_V50_Dur96": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Uniform_V50_Dur96_Noisy": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "DoublePk_V50_Dur96": {
+    "cso": 430581.0,
+    "flood": 0.0
+  },
+  "DoublePk_V50_Dur96_Noisy": {
+    "cso": 271226.0,
+    "flood": 0.0
+  },
+  "SkewR_V50_Dur96": {
+    "cso": 112071.0,
+    "flood": 0.0
+  },
+  "SkewR_V50_Dur96_Noisy": {
+    "cso": 99053.0,
+    "flood": 0.0
+  },
+  "SkewL_V50_Dur96": {
+    "cso": 234164.0,
+    "flood": 0.0
+  },
+  "SkewL_V50_Dur96_Noisy": {
+    "cso": 355035.0,
+    "flood": 0.0
+  },
+  "Tri_V75_Dur12": {
+    "cso": 6289004.0,
+    "flood": 828396.0
+  },
+  "Tri_V75_Dur12_Noisy": {
+    "cso": 7700744.0,
+    "flood": 1140680.0
+  },
+  "Bell_V75_Dur12": {
+    "cso": 7772888.0,
+    "flood": 4023615.0
+  },
+  "Bell_V75_Dur12_Noisy": {
+    "cso": 7502740.0,
+    "flood": 3729715.0
+  },
+  "Uniform_V75_Dur12": {
+    "cso": 9726829.0,
+    "flood": 0.0
+  },
+  "Uniform_V75_Dur12_Noisy": {
+    "cso": 10445637.0,
+    "flood": 55671.0
+  },
+  "DoublePk_V75_Dur12": {
+    "cso": 6943856.0,
+    "flood": 5188109.0
+  },
+  "DoublePk_V75_Dur12_Noisy": {
+    "cso": 6772136.0,
+    "flood": 5422310.0
+  },
+  "SkewR_V75_Dur12": {
+    "cso": 3724452.0,
+    "flood": 0.0
+  },
+  "SkewR_V75_Dur12_Noisy": {
+    "cso": 3159005.0,
+    "flood": 0.0
+  },
+  "SkewL_V75_Dur12": {
+    "cso": 7352427.0,
+    "flood": 1376851.0
+  },
+  "SkewL_V75_Dur12_Noisy": {
+    "cso": 7216241.0,
+    "flood": 1141013.0
+  },
+  "Tri_V75_Dur24": {
+    "cso": 8431348.0,
+    "flood": 0.0
+  },
+  "Tri_V75_Dur24_Noisy": {
+    "cso": 7987070.0,
+    "flood": 78089.0
+  },
+  "Bell_V75_Dur24": {
+    "cso": 8951230.0,
+    "flood": 0.0
+  },
+  "Bell_V75_Dur24_Noisy": {
+    "cso": 9206388.0,
+    "flood": 0.0
+  },
+  "Uniform_V75_Dur24": {
+    "cso": 6901313.0,
+    "flood": 0.0
+  },
+  "Uniform_V75_Dur24_Noisy": {
+    "cso": 6361577.0,
+    "flood": 0.0
+  },
+  "DoublePk_V75_Dur24": {
+    "cso": 8225707.0,
+    "flood": 1187151.0
+  },
+  "DoublePk_V75_Dur24_Noisy": {
+    "cso": 8494195.0,
+    "flood": 1756411.0
+  },
+  "SkewR_V75_Dur24": {
+    "cso": 7336260.0,
+    "flood": 0.0
+  },
+  "SkewR_V75_Dur24_Noisy": {
+    "cso": 7288978.0,
+    "flood": 0.0
+  },
+  "SkewL_V75_Dur24": {
+    "cso": 8514778.0,
+    "flood": 0.0
+  },
+  "SkewL_V75_Dur24_Noisy": {
+    "cso": 8900332.0,
+    "flood": 0.0
+  },
+  "Tri_V75_Dur48": {
+    "cso": 5434870.0,
+    "flood": 0.0
+  },
+  "Tri_V75_Dur48_Noisy": {
+    "cso": 6820495.0,
+    "flood": 0.0
+  },
+  "Bell_V75_Dur48": {
+    "cso": 7300785.0,
+    "flood": 0.0
+  },
+  "Bell_V75_Dur48_Noisy": {
+    "cso": 8222204.0,
+    "flood": 0.0
+  },
+  "Uniform_V75_Dur48": {
+    "cso": 4547333.0,
+    "flood": 0.0
+  },
+  "Uniform_V75_Dur48_Noisy": {
+    "cso": 5036412.0,
+    "flood": 0.0
+  },
+  "DoublePk_V75_Dur48": {
+    "cso": 7313300.0,
+    "flood": 0.0
+  },
+  "DoublePk_V75_Dur48_Noisy": {
+    "cso": 7349068.0,
+    "flood": 0.0
+  },
+  "SkewR_V75_Dur48": {
+    "cso": 6410183.0,
+    "flood": 0.0
+  },
+  "SkewR_V75_Dur48_Noisy": {
+    "cso": 4895731.0,
+    "flood": 0.0
+  },
+  "SkewL_V75_Dur48": {
+    "cso": 6795996.0,
+    "flood": 0.0
+  },
+  "SkewL_V75_Dur48_Noisy": {
+    "cso": 7114604.0,
+    "flood": 0.0
+  },
+  "Tri_V75_Dur96": {
+    "cso": 3602667.0,
+    "flood": 0.0
+  },
+  "Tri_V75_Dur96_Noisy": {
+    "cso": 3569247.0,
+    "flood": 0.0
+  },
+  "Bell_V75_Dur96": {
+    "cso": 3915736.0,
+    "flood": 0.0
+  },
+  "Bell_V75_Dur96_Noisy": {
+    "cso": 4610847.0,
+    "flood": 0.0
+  },
+  "Uniform_V75_Dur96": {
+    "cso": 1585264.0,
+    "flood": 0.0
+  },
+  "Uniform_V75_Dur96_Noisy": {
+    "cso": 2314388.0,
+    "flood": 0.0
+  },
+  "DoublePk_V75_Dur96": {
+    "cso": 4484411.0,
+    "flood": 0.0
+  },
+  "DoublePk_V75_Dur96_Noisy": {
+    "cso": 4518338.0,
+    "flood": 0.0
+  },
+  "SkewR_V75_Dur96": {
+    "cso": 2959394.0,
+    "flood": 0.0
+  },
+  "SkewR_V75_Dur96_Noisy": {
+    "cso": 3828198.0,
+    "flood": 0.0
+  },
+  "SkewL_V75_Dur96": {
+    "cso": 4023985.0,
+    "flood": 0.0
+  },
+  "SkewL_V75_Dur96_Noisy": {
+    "cso": 3847883.0,
+    "flood": 0.0
+  },
+  "Tri_V100_Dur12": {
+    "cso": 8769367.0,
+    "flood": 4597242.0
+  },
+  "Tri_V100_Dur12_Noisy": {
+    "cso": 9301342.0,
+    "flood": 4704079.0
+  },
+  "Bell_V100_Dur12": {
+    "cso": 9762511.0,
+    "flood": 9879469.0
+  },
+  "Bell_V100_Dur12_Noisy": {
+    "cso": 9897165.0,
+    "flood": 8896762.0
+  },
+  "Uniform_V100_Dur12": {
+    "cso": 15760296.0,
+    "flood": 1725691.0
+  },
+  "Uniform_V100_Dur12_Noisy": {
+    "cso": 15453916.0,
+    "flood": 991112.0
+  },
+  "DoublePk_V100_Dur12": {
+    "cso": 8663572.0,
+    "flood": 10971584.0
+  },
+  "DoublePk_V100_Dur12_Noisy": {
+    "cso": 8786242.0,
+    "flood": 9187837.0
+  },
+  "SkewR_V100_Dur12": {
+    "cso": 7562380.0,
+    "flood": 1332507.0
+  },
+  "SkewR_V100_Dur12_Noisy": {
+    "cso": 7455831.0,
+    "flood": 1297087.0
+  },
+  "SkewL_V100_Dur12": {
+    "cso": 9990987.0,
+    "flood": 6097027.0
+  },
+  "SkewL_V100_Dur12_Noisy": {
+    "cso": 9822372.0,
+    "flood": 5721096.0
+  },
+  "Tri_V100_Dur24": {
+    "cso": 15664455.0,
+    "flood": 185934.0
+  },
+  "Tri_V100_Dur24_Noisy": {
+    "cso": 15599324.0,
+    "flood": 88822.0
+  },
+  "Bell_V100_Dur24": {
+    "cso": 14796255.0,
+    "flood": 2170504.0
+  },
+  "Bell_V100_Dur24_Noisy": {
+    "cso": 15052778.0,
+    "flood": 2109518.0
+  },
+  "Uniform_V100_Dur24": {
+    "cso": 13320418.0,
+    "flood": 0.0
+  },
+  "Uniform_V100_Dur24_Noisy": {
+    "cso": 12996602.0,
+    "flood": 0.0
+  },
+  "DoublePk_V100_Dur24": {
+    "cso": 11725872.0,
+    "flood": 5335315.0
+  },
+  "DoublePk_V100_Dur24_Noisy": {
+    "cso": 10911872.0,
+    "flood": 3898525.0
+  },
+  "SkewR_V100_Dur24": {
+    "cso": 15595698.0,
+    "flood": 0.0
+  },
+  "SkewR_V100_Dur24_Noisy": {
+    "cso": 15516308.0,
+    "flood": 44011.0
+  },
+  "SkewL_V100_Dur24": {
+    "cso": 15341800.0,
+    "flood": 735002.0
+  },
+  "SkewL_V100_Dur24_Noisy": {
+    "cso": 15416744.0,
+    "flood": 867808.0
+  },
+  "Tri_V100_Dur48": {
+    "cso": 13487618.0,
+    "flood": 0.0
+  },
+  "Tri_V100_Dur48_Noisy": {
+    "cso": 13552061.0,
+    "flood": 0.0
+  },
+  "Bell_V100_Dur48": {
+    "cso": 14090450.0,
+    "flood": 0.0
+  },
+  "Bell_V100_Dur48_Noisy": {
+    "cso": 14386751.0,
+    "flood": 0.0
+  },
+  "Uniform_V100_Dur48": {
+    "cso": 9490026.0,
+    "flood": 0.0
+  },
+  "Uniform_V100_Dur48_Noisy": {
+    "cso": 9704166.0,
+    "flood": 0.0
+  },
+  "DoublePk_V100_Dur48": {
+    "cso": 13936708.0,
+    "flood": 469798.0
+  },
+  "DoublePk_V100_Dur48_Noisy": {
+    "cso": 14088111.0,
+    "flood": 618085.0
+  },
+  "SkewR_V100_Dur48": {
+    "cso": 13199980.0,
+    "flood": 0.0
+  },
+  "SkewR_V100_Dur48_Noisy": {
+    "cso": 13268168.0,
+    "flood": 0.0
+  },
+  "SkewL_V100_Dur48": {
+    "cso": 14119676.0,
+    "flood": 0.0
+  },
+  "SkewL_V100_Dur48_Noisy": {
+    "cso": 13018965.0,
+    "flood": 0.0
+  },
+  "Tri_V100_Dur96": {
+    "cso": 10780276.0,
+    "flood": 0.0
+  },
+  "Tri_V100_Dur96_Noisy": {
+    "cso": 10094232.0,
+    "flood": 0.0
+  },
+  "Bell_V100_Dur96": {
+    "cso": 11448589.0,
+    "flood": 0.0
+  },
+  "Bell_V100_Dur96_Noisy": {
+    "cso": 12608743.0,
+    "flood": 0.0
+  },
+  "Uniform_V100_Dur96": {
+    "cso": 6736252.0,
+    "flood": 0.0
+  },
+  "Uniform_V100_Dur96_Noisy": {
+    "cso": 7032265.0,
+    "flood": 0.0
+  },
+  "DoublePk_V100_Dur96": {
+    "cso": 10569226.0,
+    "flood": 0.0
+  },
+  "DoublePk_V100_Dur96_Noisy": {
+    "cso": 10173753.0,
+    "flood": 0.0
+  },
+  "SkewR_V100_Dur96": {
+    "cso": 8443358.0,
+    "flood": 0.0
+  },
+  "SkewR_V100_Dur96_Noisy": {
+    "cso": 8975800.0,
+    "flood": 0.0
+  },
+  "SkewL_V100_Dur96": {
+    "cso": 9858574.0,
+    "flood": 0.0
+  },
+  "SkewL_V100_Dur96_Noisy": {
+    "cso": 9706504.0,
+    "flood": 0.0
+  },
+  "Empirical_task_1pcp_24100": {
+    "cso": 9905625.0,
+    "flood": 383435.0
+  },
+  "Empirical_task_2pcp_27100": {
+    "cso": 11204135.0,
+    "flood": 897948.0
+  },
+  "Empirical_task_3pcp_30100": {
+    "cso": 11712793.0,
+    "flood": 148322.0
+  },
+  "Empirical_task_4pcp_33100": {
+    "cso": 11793605.0,
+    "flood": 1493769.0
+  },
+  "Empirical_atlas14_15min_pcp_RT10": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Empirical_atlas14_15min_pcp_RT25": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Empirical_atlas14_15min_pcp_RT50": {
+    "cso": 0.0,
+    "flood": 0.0
+  },
+  "Empirical_atlas14_15min_pcp_RT100": {
+    "cso": 322596.0,
+    "flood": 0.0
+  },
+  "Empirical_atlas14_15min_pcp_RT200": {
+    "cso": 797410.0,
+    "flood": 0.0
+  },
+  "Empirical_atlas14_15min_pcp_RT500": {
+    "cso": 2565930.0,
+    "flood": 0.0
+  },
+  "Empirical_atlas14_15min_pcp_RT1000": {
+    "cso": 3180393.0,
+    "flood": 0.0
+  }
+}

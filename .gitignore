@@ -1,0 +1,26 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Temporary SWMM simulation files
+*_LSTM.inp
+scratch/temp_*
+scratch/
+
+# Environments & IDEs
+.venv/
+env/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Git LFS / Large files if needed
+*.zip
+
+# Private SWMM Hydraulic Model & Sensitive Precipitation Data
+model/*.inp
+data/unified_precipitation.csv
